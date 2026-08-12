@@ -65,3 +65,21 @@ This document serves as a running log of CLAD (Claude AI Agents and Skills) prom
   - **Setup:** Scene object `VegetablePickerUI` + ScriptComponent wired to `Assets/Scripts/VegetablePickerUI.ts`
   - **Integration:** Other scripts import `selectedVegetable` to know which vegetable user selected
   - **Status:** Script compiled successfully; ready for scene wiring and testing in preview
+
+- **Task:** Create planting rules module from SFG dataset
+  - **File:** `Assets/Scripts/PlantingRules.ts` — TypeScript module for companion planting and spacing logic
+  - **Data source:** `Workspaces/sfg_dataset.json` (Square Foot Gardening dataset from Dina's class notes + extension offices)
+  - **Functions exposed:**
+    - `getSpacingCount(vegetableName): number` — returns plants per square (0.5 for tomato, 1 for pepper, 4 for lettuce, 16 for carrot, etc.)
+    - `getRelationship(vegetableA, vegetableB): "companion" | "enemy" | "neutral"` — companion planting logic
+    - `getAllVegetables(): string[]` — list of all known vegetables
+    - `getVegetableInfo(vegetableName): VegetableInfo` — detailed companion/enemy info for UI panels
+    - `isKnownVegetable(vegetableName): boolean` — validation function
+  - **Implementation:**
+    - Parses spacing_per_square keys (1_per_2_squares → 0.5, 16_per_square → 16)
+    - Case-insensitive, normalized plant name matching
+    - Bidirectional relationship checking (if A is companion of B, they're companions)
+    - Efficient Map-based lookups for O(1) query performance
+    - Handles parenthetical notes in plant names ("basil (large)" → "basil")
+  - **Data coverage:** 20+ plant entries, 8 spacing categories, companion/enemy pairs with evidence sources
+  - **Usage:** Grid placement logic imports getSpacingCount/getRelationship to enforce planting rules and detect conflicts
