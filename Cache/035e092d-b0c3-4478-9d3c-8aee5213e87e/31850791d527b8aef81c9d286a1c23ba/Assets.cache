@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    4ff24858-93a3-479b-b4ad-4f53033b7ffc: 035e092d-b0c3-4478-9d3c-8aee5213e87e/31850791d527b8aef81c9d286a1c23ba/Data/cucumber_icon.png
+  Assets:
+    - !<FileTexture/4ff24858-93a3-479b-b4ad-4f53033b7ffc>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 1024
+        Height: 1024
+  SourceHash: 31850791d527b8aef81c9d286a1c23ba
+  FileHash: 2e596bdcc8f9eea0df547895ca17c325
+  NativePackageItems:
+    []

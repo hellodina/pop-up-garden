@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    16ef6800-61ee-439b-afee-3992ebd96821: 7d95a21a-7d92-4f77-96d3-a8b0fff7a16a/ba4ff4d0b877cc7033e9054bfc630146/Data/pepper_icon.png
+  Assets:
+    - !<FileTexture/16ef6800-61ee-439b-afee-3992ebd96821>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 1024
+        Height: 1024
+  SourceHash: ba4ff4d0b877cc7033e9054bfc630146
+  FileHash: c3b64075a0de5feed876c50d3c810fc0
+  NativePackageItems:
+    []

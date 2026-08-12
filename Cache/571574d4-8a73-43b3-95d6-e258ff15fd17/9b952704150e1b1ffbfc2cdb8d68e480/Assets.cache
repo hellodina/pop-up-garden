@@ -1,0 +1,10 @@
+- !<AssetCache>
+  AssetFiles:
+    9a086b54-a72d-440d-80b0-14327911c400: 571574d4-8a73-43b3-95d6-e258ff15fd17/9b952704150e1b1ffbfc2cdb8d68e480/Data/cucumber_simple.svg
+  Assets:
+    - !<BinAsset/9a086b54-a72d-440d-80b0-14327911c400>
+      PackagePath: ""
+  SourceHash: 9b952704150e1b1ffbfc2cdb8d68e480
+  FileHash: 298bb46602da41d6be361667825aa283
+  NativePackageItems:
+    []

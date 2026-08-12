@@ -1,0 +1,10 @@
+<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Pod body - curved oval -->
+  <path d="M 210 200 Q 170 230 170 290 Q 170 340 210 370 Q 280 390 320 360 Q 350 330 340 260 Q 330 210 280 190 Q 240 180 210 200 Z" fill="#3d7d26" stroke="#1d5d1d" stroke-width="5"/>
+  <!-- Stem -->
+  <line x1="210" y1="200" x2="200" y2="160" stroke="#2d5d1d" stroke-width="4" stroke-linecap="round"/>
+  <!-- Leaf -->
+  <ellipse cx="180" cy="140" rx="25" ry="18" fill="#2d9d2d" stroke="#1d6d1d" stroke-width="4" transform="rotate(-45 180 140)"/>
+  <!-- Vine tendril -->
+  <path d="M 200 160 Q 180 140 170 120" stroke="#2d5d1d" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>

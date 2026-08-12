@@ -1,0 +1,14 @@
+<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Stem -->
+  <line x1="256" y1="300" x2="256" y2="420" stroke="#2d5016" stroke-width="5" stroke-linecap="round"/>
+  <!-- Top leaf -->
+  <ellipse cx="256" cy="120" rx="45" ry="35" fill="#2d9d2d" stroke="#1d6d1d" stroke-width="5"/>
+  <!-- Middle left leaf -->
+  <ellipse cx="200" cy="200" rx="45" ry="35" fill="#2d9d2d" stroke="#1d6d1d" stroke-width="5" transform="rotate(-30 200 200)"/>
+  <!-- Middle right leaf -->
+  <ellipse cx="312" cy="200" rx="45" ry="35" fill="#2d9d2d" stroke="#1d6d1d" stroke-width="5" transform="rotate(30 312 200)"/>
+  <!-- Bottom left leaf -->
+  <ellipse cx="190" cy="280" rx="45" ry="35" fill="#2d9d2d" stroke="#1d6d1d" stroke-width="5" transform="rotate(-40 190 280)"/>
+  <!-- Bottom right leaf -->
+  <ellipse cx="322" cy="280" rx="45" ry="35" fill="#2d9d2d" stroke="#1d6d1d" stroke-width="5" transform="rotate(40 322 280)"/>
+</svg>

@@ -26,7 +26,7 @@ interface SFGDataset {
 }
 
 // Load the dataset at module scope
-const SFG_DATASET: SFGDataset = requireAsset("../../Workspaces/sfg_dataset.json") as SFGDataset
+const SFG_DATASET: SFGDataset = requireAsset("Workspaces/sfg_dataset.json") as unknown as SFGDataset
 
 // Build lookup maps for faster access
 type Relationship = "companion" | "enemy" | "neutral"

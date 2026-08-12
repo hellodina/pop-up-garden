@@ -1,0 +1,12 @@
+- !<Material/4c95ab4f-cdd3-4052-ae79-3b7722941529>
+  PackagePath: ""
+  PassesInfo:
+    - BlendMode: PremultipliedAlphaAuto
+      Defines: []
+      Properties:
+        - Name: baseTex
+          Type: Texture
+          Value: Icons/tomato_icon.png
+        - Name: baseColor
+          Type: VEC4
+          Value: [1.0, 1.0, 1.0, 1.0]

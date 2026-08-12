@@ -1,0 +1,10 @@
+- !<AssetCache>
+  AssetFiles:
+    6bcba1d2-f171-479a-995d-bcbd44877766: 2d8ec264-22af-4e4f-8713-e55dc786280c/9f09685ad53f3bc3a61adf6039e9eaa3/Data/basil_simple.svg
+  Assets:
+    - !<BinAsset/6bcba1d2-f171-479a-995d-bcbd44877766>
+      PackagePath: ""
+  SourceHash: 9f09685ad53f3bc3a61adf6039e9eaa3
+  FileHash: 0b4335299e314a28606ce22e18278219
+  NativePackageItems:
+    []

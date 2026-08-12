@@ -1,0 +1,10 @@
+- !<AssetCache>
+  AssetFiles:
+    235c8199-1f45-4269-8260-857dea535546: 474c546d-51cc-4560-ae4e-1a33902be297/af07eb2493a447dd989439eea232a74c/Data/kale_simple.svg
+  Assets:
+    - !<BinAsset/235c8199-1f45-4269-8260-857dea535546>
+      PackagePath: ""
+  SourceHash: af07eb2493a447dd989439eea232a74c
+  FileHash: da6daa23d22366942b5457e890d9551c
+  NativePackageItems:
+    []

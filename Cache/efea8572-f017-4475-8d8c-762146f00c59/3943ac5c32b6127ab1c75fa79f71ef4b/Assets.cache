@@ -1,0 +1,10 @@
+- !<AssetCache>
+  AssetFiles:
+    a8e1aa4a-2c21-4b1c-8519-55edaf26f004: efea8572-f017-4475-8d8c-762146f00c59/3943ac5c32b6127ab1c75fa79f71ef4b/Data/pepper_simple.svg
+  Assets:
+    - !<BinAsset/a8e1aa4a-2c21-4b1c-8519-55edaf26f004>
+      PackagePath: ""
+  SourceHash: 3943ac5c32b6127ab1c75fa79f71ef4b
+  FileHash: e9289f1d9af51a2afe02d72dde77ac6a
+  NativePackageItems:
+    []

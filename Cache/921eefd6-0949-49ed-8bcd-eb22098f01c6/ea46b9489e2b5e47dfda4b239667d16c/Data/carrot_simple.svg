@@ -1,0 +1,10 @@
+<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Root body - triangle/cone -->
+  <path d="M 240 150 L 180 380 L 332 380 L 272 150 Z" fill="#ff8c3a" stroke="#d46a2a" stroke-width="5"/>
+  <!-- Green leafy top - simple pointed leaves -->
+  <ellipse cx="230" cy="120" rx="22" ry="18" fill="none" stroke="#2d7d26" stroke-width="5" transform="rotate(-35 230 120)"/>
+  <ellipse cx="256" cy="100" rx="20" ry="20" fill="#2d7d26" stroke="#1d5d1d" stroke-width="5"/>
+  <ellipse cx="282" cy="120" rx="22" ry="18" fill="none" stroke="#2d7d26" stroke-width="5" transform="rotate(35 282 120)"/>
+  <!-- Center leaf line -->
+  <line x1="256" y1="110" x2="256" y2="70" stroke="#1d5d1d" stroke-width="3" stroke-linecap="round"/>
+</svg>

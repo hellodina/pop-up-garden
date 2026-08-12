@@ -1,0 +1,10 @@
+- !<AssetCache>
+  AssetFiles:
+    50c7dff7-f608-44e2-b7bc-3a76f9558c67: 80945e53-7da6-47a0-a925-3f473e1f7dac/3798777911debe5646919eec40c50a0f/Data/bean_simple.svg
+  Assets:
+    - !<BinAsset/50c7dff7-f608-44e2-b7bc-3a76f9558c67>
+      PackagePath: ""
+  SourceHash: 3798777911debe5646919eec40c50a0f
+  FileHash: 397ad14b4d074a2345813035753e1f5a
+  NativePackageItems:
+    []

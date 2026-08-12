@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    93a94be4-34f4-4f71-9fe8-b9712b0842f5: e4d7c8bd-e38d-4d38-93cf-960997f23fc4/bc9e8db21ba6cb9c5066a012b6c6b1b2/Data/tomato_icon.png
+  Assets:
+    - !<FileTexture/93a94be4-34f4-4f71-9fe8-b9712b0842f5>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 1024
+        Height: 1024
+  SourceHash: bc9e8db21ba6cb9c5066a012b6c6b1b2
+  FileHash: ba5e3580066520a08021bcf0ae481e6b
+  NativePackageItems:
+    []

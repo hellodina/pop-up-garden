@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    cf318b35-a32f-4762-b072-de7496f834f7: a525c340-14d4-4e93-8371-5cc1fbfa9832/f9869955cb678b6335b63baa60391a6d/Data/lettuce_icon.png
+  Assets:
+    - !<FileTexture/cf318b35-a32f-4762-b072-de7496f834f7>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 1024
+        Height: 1024
+  SourceHash: f9869955cb678b6335b63baa60391a6d
+  FileHash: cb583bf7000d40ae2e66ab356aee9b6b
+  NativePackageItems:
+    []

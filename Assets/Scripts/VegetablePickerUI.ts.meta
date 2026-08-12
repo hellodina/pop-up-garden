@@ -1,0 +1,50 @@
+- !<AssetImportMetadata/7696a97a-f68d-41d4-9e35-b47e5617e48e>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 3e9c00f7-eee3-4578-9bf6-2df0b0646761
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 3e9c00f7-eee3-4578-9bf6-2df0b0646761
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 46fe8358-1645-4db1-94a6-497736e28b00
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/46fe8358-1645-4db1-94a6-497736e28b00>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: b440abe8-a2db-450f-a264-c539c283bc51
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    buttonGap: false
+    buttonSize: false
+    selectedButtonScale: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - buttonSize: 3.500000
+      buttonGap: 0.400000
+      selectedButtonScale: 1.150000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input float buttonSize = 3.5 {"hint":"Size of each vegetable button in cm"}'
+    - '// @input float buttonGap = 0.4 {"hint":"Gap between buttons in cm"}'
+    - '// @input float selectedButtonScale = 1.15 {"hint":"Scale factor for selected button"}'

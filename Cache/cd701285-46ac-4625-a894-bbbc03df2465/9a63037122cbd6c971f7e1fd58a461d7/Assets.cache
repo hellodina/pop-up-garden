@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    01310dff-ae51-4cd8-a492-af275afc6d38: cd701285-46ac-4625-a894-bbbc03df2465/9a63037122cbd6c971f7e1fd58a461d7/Data/kale_icon.png
+  Assets:
+    - !<FileTexture/01310dff-ae51-4cd8-a492-af275afc6d38>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 1024
+        Height: 1024
+  SourceHash: 9a63037122cbd6c971f7e1fd58a461d7
+  FileHash: f0e7394e905b7a07db121806a7210c80
+  NativePackageItems:
+    []

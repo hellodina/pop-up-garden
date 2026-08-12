@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    93b16d12-abe9-4eef-9f43-34ac85ec0beb: 73fea3ac-df4c-45b3-a557-dd083191186c/ad1f3e59914b862d66ee1e509dd9da7c/Data/basil_icon.png
+  Assets:
+    - !<FileTexture/93b16d12-abe9-4eef-9f43-34ac85ec0beb>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 1024
+        Height: 1024
+  SourceHash: ad1f3e59914b862d66ee1e509dd9da7c
+  FileHash: 17a444902667681aa5732009712f9def
+  NativePackageItems:
+    []

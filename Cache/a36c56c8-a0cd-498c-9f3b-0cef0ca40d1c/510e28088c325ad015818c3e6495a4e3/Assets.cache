@@ -1,0 +1,10 @@
+- !<AssetCache>
+  AssetFiles:
+    aa3c8909-c573-4493-9069-55a39b1727d8: a36c56c8-a0cd-498c-9f3b-0cef0ca40d1c/510e28088c325ad015818c3e6495a4e3/Data/lettuce_simple.svg
+  Assets:
+    - !<BinAsset/aa3c8909-c573-4493-9069-55a39b1727d8>
+      PackagePath: ""
+  SourceHash: 510e28088c325ad015818c3e6495a4e3
+  FileHash: 89f3a61885f4f83978e6dcb4e49275c1
+  NativePackageItems:
+    []

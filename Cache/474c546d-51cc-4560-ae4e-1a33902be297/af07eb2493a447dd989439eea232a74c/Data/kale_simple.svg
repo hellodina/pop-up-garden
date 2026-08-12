@@ -1,0 +1,18 @@
+<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Stem -->
+  <line x1="256" y1="280" x2="256" y2="400" stroke="#1d4d1d" stroke-width="5" stroke-linecap="round"/>
+  <!-- Center crinkled leaf -->
+  <path d="M 256 100 Q 240 140 250 180 Q 260 140 256 100 Z" fill="#1d4d1d" stroke="#0d3d0d" stroke-width="4"/>
+  <!-- Top right wavy leaf -->
+  <path d="M 290 130 Q 310 150 310 190 Q 300 170 290 130 Z" fill="#1d4d1d" stroke="#0d3d0d" stroke-width="4"/>
+  <!-- Top left wavy leaf -->
+  <path d="M 222 130 Q 202 150 202 190 Q 212 170 222 130 Z" fill="#1d4d1d" stroke="#0d3d0d" stroke-width="4"/>
+  <!-- Middle right leaf -->
+  <path d="M 310 220 Q 340 240 340 280 Q 320 250 310 220 Z" fill="#1d4d1d" stroke="#0d3d0d" stroke-width="4"/>
+  <!-- Middle left leaf -->
+  <path d="M 202 220 Q 172 240 172 280 Q 192 250 202 220 Z" fill="#1d4d1d" stroke="#0d3d0d" stroke-width="4"/>
+  <!-- Bottom right leaf -->
+  <path d="M 300 300 Q 330 320 330 360 Q 310 330 300 300 Z" fill="#1d4d1d" stroke="#0d3d0d" stroke-width="4"/>
+  <!-- Bottom left leaf -->
+  <path d="M 212 300 Q 182 320 182 360 Q 202 330 212 300 Z" fill="#1d4d1d" stroke="#0d3d0d" stroke-width="4"/>
+</svg>

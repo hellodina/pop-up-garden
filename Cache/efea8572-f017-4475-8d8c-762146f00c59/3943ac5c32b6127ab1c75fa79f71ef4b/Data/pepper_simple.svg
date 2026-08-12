@@ -1,0 +1,9 @@
+<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Stem -->
+  <rect x="244" y="60" width="24" height="60" fill="none" stroke="#2d5016" stroke-width="4" stroke-linecap="round" rx="2"/>
+  <!-- Calyx points -->
+  <line x1="220" y1="120" x2="200" y2="100" stroke="#2d5016" stroke-width="4" stroke-linecap="round"/>
+  <line x1="292" y1="120" x2="312" y2="100" stroke="#2d5016" stroke-width="4" stroke-linecap="round"/>
+  <!-- Bell pepper body -->
+  <path d="M 200 140 Q 160 180 160 250 Q 160 320 200 360 L 312 360 Q 352 320 352 250 Q 352 180 312 140 Q 280 120 256 120 Q 232 120 200 140 Z" fill="#ff6b35" stroke="#d64228" stroke-width="5"/>
+</svg>

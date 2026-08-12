@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    144491be-d51d-43fe-b710-112fa43fe0e7: 590c305b-7016-4617-8800-f8a2fad19d06/a862b78b44bb91a6123b04e97bee314f/Data/carrot_icon.png
+  Assets:
+    - !<FileTexture/144491be-d51d-43fe-b710-112fa43fe0e7>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 1024
+        Height: 1024
+  SourceHash: a862b78b44bb91a6123b04e97bee314f
+  FileHash: 89ade42cf277d0e45681e3629bda9fb1
+  NativePackageItems:
+    []

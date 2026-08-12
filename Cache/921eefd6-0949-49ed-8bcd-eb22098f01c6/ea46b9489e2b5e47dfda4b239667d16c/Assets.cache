@@ -1,0 +1,10 @@
+- !<AssetCache>
+  AssetFiles:
+    bcde7ba6-fca1-41c2-bb4a-0292cdb03f7c: 921eefd6-0949-49ed-8bcd-eb22098f01c6/ea46b9489e2b5e47dfda4b239667d16c/Data/carrot_simple.svg
+  Assets:
+    - !<BinAsset/bcde7ba6-fca1-41c2-bb4a-0292cdb03f7c>
+      PackagePath: ""
+  SourceHash: ea46b9489e2b5e47dfda4b239667d16c
+  FileHash: 667eb653a70b304e6560680e0d01626f
+  NativePackageItems:
+    []

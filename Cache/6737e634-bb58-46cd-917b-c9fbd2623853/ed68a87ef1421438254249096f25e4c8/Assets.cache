@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    3f915bb6-0ad9-4a07-a84a-954f57a38480: 6737e634-bb58-46cd-917b-c9fbd2623853/ed68a87ef1421438254249096f25e4c8/Data/bean_icon.png
+  Assets:
+    - !<FileTexture/3f915bb6-0ad9-4a07-a84a-954f57a38480>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 1024
+        Height: 1024
+  SourceHash: ed68a87ef1421438254249096f25e4c8
+  FileHash: 6010e6a8929c31b02a43feff257496d5
+  NativePackageItems:
+    []
