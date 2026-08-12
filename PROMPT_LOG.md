@@ -45,3 +45,23 @@ This document serves as a running log of CLAD (Claude AI Agents and Skills) prom
   - **Generated assets:** 8 PNG texture files (basil_icon.png, bean_icon.png, carrot_icon.png, cucumber_icon.png, kale_icon.png, lettuce_icon.png, pepper_icon.png, tomato_icon.png)
   - **Import:** Copied all PNG files to `Assets/Icons/`, replacing the earlier SVG icon set
   - **Result:** Lens Studio project now uses 8 raster vegetable icons (generated via custom script, not CLAD skill) ready for UI integration
+
+- **Task:** Add transparency to vegetable icon PNGs
+  - **Method:** Custom Python script (`make_transparent.py`) using Pillow to remove solid backgrounds and add alpha channel with feathered edges
+  - **Process:** Sampled background color from image corners, applied tolerance-based alpha cutout with 20 cm feather width for soft edges
+  - **Output:** 8 transparent PNG files saved to `generated_icons_transparent/` with proper alpha compositing for screen rendering
+  - **Result:** Icons now have transparent backgrounds suitable for UI button rendering without solid color borders
+
+- **Task:** Build vegetable picker UI component
+  - **Skill used:** `/specs-build-ui`
+  - **Component:** `VegetablePickerUI.ts` — SpectaclesUIKit-based horizontal button picker
+  - **Features:**
+    - 8 tappable vegetable buttons in horizontal scrollable row (positioned above 4x4 garden grid)
+    - Icon buttons sized 3.5×3.5 cm with 0.4 cm gaps, compact to fit in top 20% of screen
+    - Tap handler selects vegetable and stores in exported `selectedVegetable` variable
+    - Visual feedback: selected button scales up by 1.15x
+    - Fully configurable via `@input` properties in Lens Studio Inspector
+    - Positioned at y=20, z=-110 cm (above grid at standard Specs focal distance)
+  - **Setup:** Scene object `VegetablePickerUI` + ScriptComponent wired to `Assets/Scripts/VegetablePickerUI.ts`
+  - **Integration:** Other scripts import `selectedVegetable` to know which vegetable user selected
+  - **Status:** Script compiled successfully; ready for scene wiring and testing in preview
