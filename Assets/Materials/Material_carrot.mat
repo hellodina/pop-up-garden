@@ -1,12 +1,4 @@
-- !<Material/4c95ab4f-cdd3-4052-ae79-3b7722941529>
+- !<Material/c6716d2e-3309-4e60-959d-f5b83cb9eb46>
   PackagePath: ""
   PassesInfo:
-    - BlendMode: PremultipliedAlphaAuto
-      Defines: []
-      Properties:
-        - Name: baseTex
-          Type: Texture
-          Value: Icons/carrot_icon.png
-        - Name: baseColor
-          Type: VEC4
-          Value: [1.0, 1.0, 1.0, 1.0]
+    []

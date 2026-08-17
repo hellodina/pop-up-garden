@@ -51,7 +51,7 @@ function component(target) {
     });
 }
 // Button Setup Controller
-// Configures vegetable picker buttons with interactions
+// Configures vegetable picker buttons with interactions, positions, and materials
 let ButtonSetup = (() => {
     let _classDecorators = [component];
     let _classDescriptor;
@@ -98,7 +98,7 @@ let ButtonSetup = (() => {
                     debug.log(`[ButtonSetup] Button not found: ${buttonName}`);
                     continue;
                 }
-                // Setup ScreenTransform
+                // 1. Setup ScreenTransform with position and size
                 let screenTransform = buttonObj.getComponent("Component.ScreenTransform");
                 if (!screenTransform) {
                     screenTransform = buttonObj.addComponent("Component.ScreenTransform");
@@ -108,13 +108,45 @@ let ButtonSetup = (() => {
                 rect.width = 2.0;
                 rect.height = 2.0;
                 screenTransform.rect = rect;
-                // Setup Interactable
+                // 2. Setup Image component with material reference
+                let imageComponent = buttonObj.getComponent("Component.Image");
+                if (imageComponent) {
+                    // Asset reference will be loaded from Materials folder
+                    const materialPath = `../Materials/Material_${veg.name}.mat`;
+                    try {
+                        const material = requireAsset(materialPath);
+                        if (material) {
+                            imageComponent.mainMaterial = material;
+                            debug.log(`[ButtonSetup] Material loaded for ${buttonName}: ${materialPath}`);
+                        }
+                    }
+                    catch (e) {
+                        debug.log(`[ButtonSetup] Failed to load material for ${buttonName}: ${materialPath}`);
+                    }
+                }
+                // 3. Setup Interactable for tap detection
                 let interactable = buttonObj.getComponent("Component.Interactable");
                 if (!interactable) {
                     interactable = buttonObj.addComponent("Component.Interactable");
                 }
+                // 4. Wire tap event handler to update selected vegetable
+                this.wrapInteractableForTap(buttonObj, veg.name);
                 debug.log(`[ButtonSetup] Configured ${buttonName}`);
             }
+        }
+        wrapInteractableForTap(buttonObj, vegName) {
+            const interactable = buttonObj.getComponent("Component.Interactable");
+            if (!interactable)
+                return;
+            // Create a handler that updates the UI when tapped
+            const onTap = () => {
+                if (this.uiController) {
+                    this.uiController.setSelectedVegetable(vegName);
+                    debug.log(`[ButtonSetup] Selected vegetable: ${vegName}`);
+                }
+            };
+            // Subscribe to the interactable's standard tap event
+            interactable.onTap.add(onTap);
         }
     };
     __setFunctionName(_classThis, "ButtonSetup");

@@ -1,8 +1,48 @@
 CollapsedEntities:
   type: stringset
   value:
-    size: 564
+    size: 605
     values:
+      - Echopark.hdr
+      - Icons/basil_icon.png
+      - Icons/bean_icon.png
+      - Icons/carrot_icon.png
+      - Icons/cucumber_icon.png
+      - Icons/kale_icon.png
+      - Icons/lettuce_icon.png
+      - Icons/pepper_icon.png
+      - Icons/tomato_icon.png
+      - Image 10.mat
+      - Image 11.mat
+      - Image 12.mat
+      - Image 13.mat
+      - Image 14.mat
+      - Image 15.mat
+      - Image 16.mat
+      - Image 2.mat
+      - Image 3.mat
+      - Image 4.mat
+      - Image 5.mat
+      - Image 6.mat
+      - Image 7.mat
+      - Image 8.mat
+      - Image 9.mat
+      - Image.mat
+      - Image.png
+      - Materials
+      - Materials/Material_basil.mat
+      - Materials/Material_bean.mat
+      - Materials/Material_carrot.mat
+      - Materials/Material_cucumber.mat
+      - Materials/Material_kale.mat
+      - Materials/Material_lettuce.mat
+      - Materials/Material_pepper.mat
+      - Materials/Material_tomato.mat
+      - Scripts
+      - Scripts/ButtonSetup.ts
+      - Scripts/PlantingRules.ts
+      - Scripts/VegetableButtonCreator.ts
+      - Scripts/VegetablePickerUI.ts
       - SpectaclesInteractionKit.lspkg
       - SpectaclesInteractionKit.lspkg/Assets
       - SpectaclesInteractionKit.lspkg/Assets/Audio
@@ -567,4 +607,5 @@ CollapsedEntities:
       - SpectaclesUIKit.lspkg/Textures/test-image.jpg
       - SpectaclesUIKit.lspkg/package.native
       - SpectaclesUIKit.lspkg/package_dependencies.json
+      - flat.ss_graph
   options: 4

@@ -26,9 +26,7 @@
   ExportUid: 00000000-0000-0000-0000-000000000000
   PackagePolicy: CanBeUnpacked
   ScriptInputsHidden:
-    buttonGap: false
-    buttonSize: false
-    selectedButtonScale: false
+    {}
   ScriptTypesHidden:
     {}
   ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
@@ -38,13 +36,10 @@
   Attachments:
     []
   DefaultScriptInputs:
-    - buttonSize: 3.500000
-      buttonGap: 0.400000
-      selectedButtonScale: 1.150000
+    -
+      {}
   ScriptTypes:
     -
       {}
   InputLines:
-    - '// @input float buttonSize = 3.5 {"hint":"Size of each vegetable button in cm"}'
-    - '// @input float buttonGap = 0.4 {"hint":"Gap between buttons in cm"}'
-    - '// @input float selectedButtonScale = 1.15 {"hint":"Scale factor for selected button"}'
+    []

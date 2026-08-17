@@ -83,3 +83,22 @@ This document serves as a running log of CLAD (Claude AI Agents and Skills) prom
     - Handles parenthetical notes in plant names ("basil (large)" → "basil")
   - **Data coverage:** 20+ plant entries, 8 spacing categories, companion/enemy pairs with evidence sources
   - **Usage:** Grid placement logic imports getSpacingCount/getRelationship to enforce planting rules and detect conflicts
+
+---
+
+## 2026-08-16
+
+- **Task:** Configure vegetable picker buttons (UI layout, materials, interactions)
+  - **Initial Approach:** Multiple agent attempts to create 8 Button_* SceneObjects, assign ScreenTransform anchors, and wire materials
+  - **False Dead-End:** Agents incorrectly checked saved `Assets/Scene.scene` file instead of live Lens Studio scene state. File-based verification showed buttons "don't exist" even though they were created in live editor memory. This led to ~1 hour of fruitless HTTP/MCP debugging attempting direct tool invocation via localhost:50049, which returned 501 Not Implemented errors.
+  - **Root Cause:** Lens Studio keeps scene in memory during editing; changes don't persist to disk until save. Agents were verifying against stale on-disk state rather than querying live scene graph.
+  - **Actual Solution:** Buttons were successfully created in live Lens Studio. User applied fixes directly in editor:
+    - Set ScreenTransform anchor values to create horizontal row (top=0.95, bottom=0.65, left/right per button)
+    - Assigned 8 material assets (Material_tomato through Material_carrot) to each button's Image component
+    - Removed duplicate Button_tomato object
+  - **Lesson:** When working with live editors, verify against runtime state (via scene-graphql, live queries, or visual preview) rather than assuming saved files are authoritative.
+  - **Files Created (for reference):**
+    - `BUTTON_FIX_GUIDE.md` — Script editor code + manual configuration table for future reference
+    - `Assets/Scripts/FixButtonLayout.ts` — Helper component template (not used, but available)
+    - `Assets/Scripts/ButtonSetup.ts` — Runtime button setup helper (not needed once manually configured)
+  - **Verification:** Buttons now display in live preview with correct positions and icon materials; ready for interaction testing

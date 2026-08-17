@@ -1,3 +1,4 @@
 data:
   externalSources:
-    []
+    - 278b9ed4-f5af-4e8e-9f21-237ca399dc21: /Applications/Lens Studio.app/Contents/JsPlugins/PresetsRegistry/Assets/ImageMaterial/Resources/Image.png
+    - a5226165-c606-4910-8377-6b2873ececb5: /Applications/Lens Studio.app/Contents/JsPlugins/PresetsRegistry/Assets/Resources/flat.ss_graph
