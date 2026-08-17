@@ -1,7 +1,7 @@
 CollapsedEntities:
   type: stringset
   value:
-    size: 605
+    size: 606
     values:
       - Echopark.hdr
       - Icons/basil_icon.png
@@ -40,6 +40,7 @@ CollapsedEntities:
       - Materials/Material_tomato.mat
       - Scripts
       - Scripts/ButtonSetup.ts
+      - Scripts/FixButtonLayout.ts
       - Scripts/PlantingRules.ts
       - Scripts/VegetableButtonCreator.ts
       - Scripts/VegetablePickerUI.ts

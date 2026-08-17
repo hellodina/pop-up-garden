@@ -102,3 +102,20 @@ This document serves as a running log of CLAD (Claude AI Agents and Skills) prom
     - `Assets/Scripts/FixButtonLayout.ts` — Helper component template (not used, but available)
     - `Assets/Scripts/ButtonSetup.ts` — Runtime button setup helper (not needed once manually configured)
   - **Verification:** Buttons now display in live preview with correct positions and icon materials; ready for interaction testing
+
+- **Task:** Implement grid square planting with companion/enemy relationship visualization
+  - **File:** `Assets/Scripts/GridManager.ts` — Manages 4x4 grid interactions and planting logic
+  - **Features:**
+    - Registers tap handlers on all 16 grid squares (grid_0_0 through grid_3_3)
+    - On tap: Applies selected vegetable's material to the square (reuses Material_* assets from picker buttons)
+    - Tracks occupancy in data structure keyed by grid position (col, row)
+    - Checks orthogonal neighbors (up, down, left, right only — no diagonals, no off-grid)
+    - Uses PlantingRules.getRelationship() to check companion/enemy relationships:
+      - Companion → tints both squares' borders green (1s animation)
+      - Enemy → tints both squares' borders red (1s animation)
+      - Neutral → no visual reaction
+    - Prevents planting in already-occupied squares (silently ignores tap)
+  - **Data Structure:** `grid[col,row] = { vegetable: string | null, materialAsset: any }`
+  - **Integration:** Imports `selectedVegetable` from VegetablePickerUI and `getRelationship` from PlantingRules
+  - **Scene Setup:** Requires ScriptComponent attached to a scene object (e.g., root or under VegetablePickerUI) pointing to GridManager.ts
+  - **Status:** Script created and compiled; ready for scene wiring
