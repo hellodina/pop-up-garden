@@ -16,3 +16,6 @@ Workspaces/**
 *.lock
 
 # Shipped by Lens Studio
+
+# Local MCP config holds an access token; never commit it
+.mcp.json
